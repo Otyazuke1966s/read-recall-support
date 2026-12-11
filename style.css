@@ -129,9 +129,32 @@ section.alt { background: var(--bg-soft); border-top: 1px solid var(--line); bor
 .gallery img { width: 100%; border-radius: 18px; box-shadow: var(--shadow); display: block; }
 .gallery figcaption { text-align: center; font-size: .88rem; color: var(--muted); margin-top: 8px; }
 .gallery-hint { text-align: center; color: var(--muted); font-size: .85rem; margin: 0; }
-.ipad-shot { margin: 40px auto 0; max-width: 520px; text-align: center; }
-.ipad-shot img { border-radius: 18px; box-shadow: var(--shadow); }
-.ipad-shot figcaption { color: var(--muted); font-size: .88rem; margin-top: 8px; }
+
+/* ---------- device switcher ---------- */
+.shots { position: relative; }
+.shots > input { position: absolute; top: 4px; left: 50%; width: 1px; height: 1px; margin: 0; opacity: 0; pointer-events: none; }
+.device-tabs {
+  display: flex; width: fit-content; margin: 0 auto 24px; padding: 4px; gap: 4px;
+  background: var(--card); border: 1px solid var(--line); border-radius: 999px;
+}
+.device-tabs label {
+  cursor: pointer; padding: 6px 18px; border-radius: 999px; font-weight: 700; font-size: .95rem;
+  color: var(--muted); white-space: nowrap; user-select: none;
+}
+.device-tabs label:hover { color: var(--text); }
+#dev-ipad:checked ~ .device-tabs label[for="dev-ipad"],
+#dev-duo:checked ~ .device-tabs label[for="dev-duo"],
+#dev-iphone:checked ~ .device-tabs label[for="dev-iphone"] { background: var(--accent); color: #fff; }
+#dev-ipad:focus-visible ~ .device-tabs label[for="dev-ipad"],
+#dev-duo:focus-visible ~ .device-tabs label[for="dev-duo"],
+#dev-iphone:focus-visible ~ .device-tabs label[for="dev-iphone"] { outline: 2px solid var(--accent); outline-offset: 2px; }
+.shots .gallery { display: none; }
+#dev-ipad:checked ~ .g-ipad,
+#dev-duo:checked ~ .g-duo,
+#dev-iphone:checked ~ .g-iphone { display: flex; }
+.g-ipad figure { width: 300px; }
+.g-duo figure { width: 440px; }
+.g-iphone figure { width: 220px; }
 
 /* ---------- two columns: price & data ---------- */
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
@@ -191,6 +214,9 @@ section.block + footer.site, section.alt + footer.site { margin-top: 0; }
   }
   .topnav::-webkit-scrollbar { display: none; }
   .topnav .lang-link { padding: 0 8px; }
-  .gallery figure { width: 190px; }
+  .g-iphone figure { width: 190px; }
+  .g-ipad figure { width: 240px; }
+  .g-duo figure { width: 320px; }
+  .device-tabs label { padding: 6px 12px; font-size: .9rem; }
   footer.site .copy { margin-left: 0; width: 100%; }
 }

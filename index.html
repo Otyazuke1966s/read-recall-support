@@ -174,23 +174,53 @@
   <div class="wrap">
     <h2 class="section-title">画面</h2>
     <p class="section-lead">見本は、このアプリのために作った「3教科のまとめ（見本）」です。</p>
-    <div class="gallery">
-      <figure><img src="img/ja/iphone-01-open.jpg" alt="開くだけで赤い文字を囲む" loading="lazy" width="478" height="1040"><figcaption>開くだけで赤い文字を囲む</figcaption></figure>
-      <figure><img src="img/ja/iphone-02-trace.jpg" alt="なぞって隠す所を足す" loading="lazy" width="478" height="1040"><figcaption>なぞって隠す所を足す</figcaption></figure>
-      <figure><img src="img/ja/iphone-03-sheet.jpg" alt="赤シートで思い出す" loading="lazy" width="478" height="1040"><figcaption>赤シートで思い出す</figcaption></figure>
-      <figure><img src="img/ja/iphone-04-blank.jpg" alt="空欄に答えを書き込む" loading="lazy" width="478" height="1040"><figcaption>空欄に書き込む</figcaption></figure>
-      <figure><img src="img/ja/iphone-05-peel.jpg" alt="はがせ！で 1 つずつ確かめる" loading="lazy" width="478" height="1040"><figcaption>はがせ！</figcaption></figure>
-      <figure><img src="img/ja/iphone-06-quiz.jpg" alt="1問1答" loading="lazy" width="478" height="1040"><figcaption>1問1答</figcaption></figure>
-      <figure><img src="img/ja/iphone-07-card.jpg" alt="暗記カード" loading="lazy" width="478" height="1040"><figcaption>暗記カード</figcaption></figure>
-      <figure><img src="img/ja/iphone-08-quick.jpg" alt="カードの見た目をおまかせで選ぶ" loading="lazy" width="478" height="1040"><figcaption>カードの見た目はおまかせ</figcaption></figure>
-      <figure><img src="img/ja/iphone-09-pen.jpg" alt="ペンで書き込む" loading="lazy" width="478" height="1040"><figcaption>ペン</figcaption></figure>
-      <figure><img src="img/ja/iphone-10-theme.jpg" alt="背景を着せ替える" loading="lazy" width="478" height="1040"><figcaption>背景を着せ替え</figcaption></figure>
+    <div class="shots">
+      <input type="radio" name="device" id="dev-ipad" checked>
+      <input type="radio" name="device" id="dev-duo">
+      <input type="radio" name="device" id="dev-iphone">
+      <div class="device-tabs" role="group" aria-label="機種を選ぶ">
+        <label for="dev-ipad">iPad</label>
+        <label for="dev-duo">iPhone Duo</label>
+        <label for="dev-iphone">iPhone</label>
+      </div>
+      <div class="gallery g-ipad">
+        <figure><img src="img/ja/ipad-01-open.jpg" alt="iPad：開くだけで赤い文字を囲む" loading="lazy" width="825" height="1100"><figcaption>開くだけで赤い文字を囲む</figcaption></figure>
+        <figure><img src="img/ja/ipad-02-trace.jpg" alt="iPad：なぞって隠す所を足す" loading="lazy" width="825" height="1100"><figcaption>なぞって隠す所を足す</figcaption></figure>
+        <figure><img src="img/ja/ipad-03-sheet.jpg" alt="iPad：赤シートで思い出す" loading="lazy" width="825" height="1100"><figcaption>赤シートで思い出す</figcaption></figure>
+        <figure><img src="img/ja/ipad-04-blank.jpg" alt="iPad：空欄に書き込む" loading="lazy" width="825" height="1100"><figcaption>空欄に書き込む</figcaption></figure>
+        <figure><img src="img/ja/ipad-05-peel.jpg" alt="iPad：はがせ！" loading="lazy" width="825" height="1100"><figcaption>はがせ！</figcaption></figure>
+        <figure><img src="img/ja/ipad-06-quiz.jpg" alt="iPad：1問1答" loading="lazy" width="825" height="1100"><figcaption>1問1答</figcaption></figure>
+        <figure><img src="img/ja/ipad-07-card.jpg" alt="iPad：暗記カード" loading="lazy" width="825" height="1100"><figcaption>暗記カード</figcaption></figure>
+        <figure><img src="img/ja/ipad-08-quick.jpg" alt="iPad：カードの見た目はおまかせ" loading="lazy" width="825" height="1100"><figcaption>カードの見た目はおまかせ</figcaption></figure>
+        <figure><img src="img/ja/ipad-09-pen.jpg" alt="iPad：ペン" loading="lazy" width="825" height="1100"><figcaption>ペン</figcaption></figure>
+        <figure><img src="img/ja/ipad-10-theme.jpg" alt="iPad：背景を着せ替え" loading="lazy" width="825" height="1100"><figcaption>背景を着せ替え</figcaption></figure>
+      </div>
+      <div class="gallery g-duo">
+        <figure><img src="img/ja/duo-01-open.jpg" alt="iPhone Duo：開くだけで赤い文字を囲む" loading="lazy" width="1200" height="844"><figcaption>開くだけで赤い文字を囲む</figcaption></figure>
+        <figure><img src="img/ja/duo-02-trace.jpg" alt="iPhone Duo：なぞって隠す所を足す" loading="lazy" width="1200" height="844"><figcaption>なぞって隠す所を足す</figcaption></figure>
+        <figure><img src="img/ja/duo-03-sheet.jpg" alt="iPhone Duo：赤シートで思い出す" loading="lazy" width="1200" height="844"><figcaption>赤シートで思い出す</figcaption></figure>
+        <figure><img src="img/ja/duo-04-blank.jpg" alt="iPhone Duo：空欄に書き込む" loading="lazy" width="1200" height="844"><figcaption>空欄に書き込む</figcaption></figure>
+        <figure><img src="img/ja/duo-05-peel.jpg" alt="iPhone Duo：はがせ！" loading="lazy" width="1200" height="844"><figcaption>はがせ！</figcaption></figure>
+        <figure><img src="img/ja/duo-06-quiz.jpg" alt="iPhone Duo：1問1答" loading="lazy" width="1200" height="844"><figcaption>1問1答</figcaption></figure>
+        <figure><img src="img/ja/duo-07-card.jpg" alt="iPhone Duo：暗記カード" loading="lazy" width="1200" height="844"><figcaption>暗記カード</figcaption></figure>
+        <figure><img src="img/ja/duo-08-quick.jpg" alt="iPhone Duo：カードの見た目はおまかせ" loading="lazy" width="1200" height="844"><figcaption>カードの見た目はおまかせ</figcaption></figure>
+        <figure><img src="img/ja/duo-09-pen.jpg" alt="iPhone Duo：ペン" loading="lazy" width="1200" height="844"><figcaption>ペン</figcaption></figure>
+        <figure><img src="img/ja/duo-10-theme.jpg" alt="iPhone Duo：背景を着せ替え" loading="lazy" width="1200" height="844"><figcaption>背景を着せ替え</figcaption></figure>
+      </div>
+      <div class="gallery g-iphone">
+        <figure><img src="img/ja/iphone-01-open.jpg" alt="iPhone：開くだけで赤い文字を囲む" loading="lazy" width="478" height="1040"><figcaption>開くだけで赤い文字を囲む</figcaption></figure>
+        <figure><img src="img/ja/iphone-02-trace.jpg" alt="iPhone：なぞって隠す所を足す" loading="lazy" width="478" height="1040"><figcaption>なぞって隠す所を足す</figcaption></figure>
+        <figure><img src="img/ja/iphone-03-sheet.jpg" alt="iPhone：赤シートで思い出す" loading="lazy" width="478" height="1040"><figcaption>赤シートで思い出す</figcaption></figure>
+        <figure><img src="img/ja/iphone-04-blank.jpg" alt="iPhone：空欄に書き込む" loading="lazy" width="478" height="1040"><figcaption>空欄に書き込む</figcaption></figure>
+        <figure><img src="img/ja/iphone-05-peel.jpg" alt="iPhone：はがせ！" loading="lazy" width="478" height="1040"><figcaption>はがせ！</figcaption></figure>
+        <figure><img src="img/ja/iphone-06-quiz.jpg" alt="iPhone：1問1答" loading="lazy" width="478" height="1040"><figcaption>1問1答</figcaption></figure>
+        <figure><img src="img/ja/iphone-07-card.jpg" alt="iPhone：暗記カード" loading="lazy" width="478" height="1040"><figcaption>暗記カード</figcaption></figure>
+        <figure><img src="img/ja/iphone-08-quick.jpg" alt="iPhone：カードの見た目はおまかせ" loading="lazy" width="478" height="1040"><figcaption>カードの見た目はおまかせ</figcaption></figure>
+        <figure><img src="img/ja/iphone-09-pen.jpg" alt="iPhone：ペン" loading="lazy" width="478" height="1040"><figcaption>ペン</figcaption></figure>
+        <figure><img src="img/ja/iphone-10-theme.jpg" alt="iPhone：背景を着せ替え" loading="lazy" width="478" height="1040"><figcaption>背景を着せ替え</figcaption></figure>
+      </div>
+      <p class="gallery-hint">← 横にスクロールできます →</p>
     </div>
-    <p class="gallery-hint">← 横にスクロールできます →</p>
-    <figure class="ipad-shot">
-      <img src="img/ja/ipad-03-sheet.jpg" alt="iPad で赤シートを使っている画面" loading="lazy" width="825" height="1100">
-      <figcaption>iPad では、ページをさらに大きく読めます。</figcaption>
-    </figure>
   </div>
 </section>
 
